@@ -36,7 +36,7 @@ portfolio/
 ├── reflections.html
 ├── contact.html
 ├── css/
-│   └── style.css
+│ └── style.css
 ├── assets_images/
 ├── evidence/
 └── README.md
