@@ -1,10 +1,17 @@
-# Ashley Mae Francisco's E-Portfolio
+# CCCS 101 E-Portfolio
+
+## Student Information
+- Student: Ashley Mae Francisco
+- Section: BSCS 1A
+
+## Repository URL
+https://github.com/avshly/my-eportfolio
+
+## Live Website
+[Visit My E-Portfolio](https://avshly.github.io/my-eportfolio/)
 
 ## About
 This e-portfolio showcases my learning journey, projects, and outputs as a Computer Science student. It highlights my understanding of different computing domains, the skills I have developed, and my reflections throughout the course.
-
-## Live Website
-Visit my e-portfolio here: [My E-Portfolio](https://avshly.github.io/my-eportfolio/))
 
 ## Website Sections
 - Home – Introduction and welcome page.
@@ -21,14 +28,14 @@ Visit my e-portfolio here: [My E-Portfolio](https://avshly.github.io/my-eportfol
 - Live Server
 
 ## How to View
-1. Download or extract the project folder.
-2. Open the folder in Visual Studio Code.
+1. Download or extract the project repository.
+2. Open the project folder in Visual Studio Code.
 3. Open index.html.
 4. Run the website using Live Server.
 
 ## Project Structure
 `text
-portfolio/
+my-eportfolio/
 ├── index.html
 ├── about.html
 ├── projects.html
@@ -36,12 +43,7 @@ portfolio/
 ├── reflections.html
 ├── contact.html
 ├── css/
-│ └── style.css
+│   └── style.css
 ├── assets_images/
 ├── evidence/
 └── README.md
-
-## Author
-**Ashley Mae Francisco**
-Bachelor of Science in Computer Science
-BSCS 1A
