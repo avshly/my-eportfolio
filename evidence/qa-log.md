@@ -12,7 +12,3 @@
 | contact.html | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
 
 CSS Validator (style.css): PASS
-
-## Bug Log
-
-No bugs recorded yet.
