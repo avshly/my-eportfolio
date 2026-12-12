@@ -12,3 +12,19 @@
 | contact.html | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
 
 CSS Validator (style.css): PASS
+
+## WCAG 2.2 Accessibility Checklist
+
+| Accessibility Check | Result | Notes |
+|---|---|---|
+| Images have descriptive alt text | PASS / N/A | All project images have descriptive alt text. Pages without images are N/A. |
+| Table headers use <th> | PASS / N/A | Domains page uses <th> for column headings. Pages without tables are N/A. |
+| Correct heading order | PASS | Checked all six pages. |
+| Page titles | PASS | All six pages have page titles. |
+| Skip links | PASS | All six pages have skip links. |
+| Language declaration (lang="en") | PASS | All six pages declare English. |
+| Text contrast | PASS | Text is readable against backgrounds on all six pages. |
+| 200% zoom | PASS | All six pages remain readable and usable. |
+| Reflow at 320px | PASS | All six pages display without horizontal scrolling or cut-off content. |
+| Keyboard accessibility | PASS | All six pages tested using keyboard navigation. |
+| Descriptive link text | PASS | Links clearly indicate their destinations. |
