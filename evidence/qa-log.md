@@ -1,4 +1,4 @@
-# QA Log: Ashley Mae Francisco
+<img width="1355" height="711" alt="image" src="https://github.com/user-attachments/assets/efa7413a-67dd-487e-9a2d-040603e94180" /># QA Log: Ashley Mae Francisco
 
 ## Test Matrix
 
@@ -28,3 +28,8 @@ CSS Validator (style.css): PASS
 | Reflow at 320px | PASS | All six pages display without horizontal scrolling or cut-off content. |
 | Keyboard accessibility | PASS | All six pages tested using keyboard navigation. |
 | Descriptive link text | PASS | Links clearly indicate their destinations. |
+
+## Bug Log
+
+No bugs were recorded during the accessibility and quality assurance testing.
+All HTML and CSS validation checks passed, and the Lighthouse Accessibility score was 100.
