@@ -40,3 +40,8 @@ portfolio/
 ├── assets_images/
 ├── evidence/
 └── README.md
+
+## Author
+**Ashley Mae Francisco**
+Bachelor of Science in Computer Science
+BSCS 1A
