@@ -35,15 +35,16 @@ I will maintain the website's clean and organized layout because it makes the co
 Commit: No code change required.
 
 ## Feedback Item 4
-Feedback: 
+
+Feedback:
 The reviewer said the e-portfolio is well-organized and easy to navigate. They suggested adding more personal details, pictures, and actual projects to make it more interesting.
 
 Decision: Adapt
 
-Reason: 
-I will consider adding more personal details and relevant visuals while continuing to showcase my actual academic projects and outputs.
+Reason:
+I added a section about my creative background and future goal to make my About page more personal and meaningful.
 
-Commit: To be added after implementing the changes.
+Commit: a09c0bc — feat: add personal creative journey to about page
 
 ## Feedback Item 5
 Feedback: 
@@ -55,11 +56,3 @@ Reason:
 I will consider adding subtle visual details and smoother transitions to improve the browsing experience while keeping the website clean and simple.
 
 Commit: To be added after implementing the changes.
-
-Decision: Adapt
-
-Reason:
-I added a section about my creative background and future
-goal to make my About page more personal and meaningful.
-
-Commit: To be added after committing the changes.
