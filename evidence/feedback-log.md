@@ -55,3 +55,11 @@ Reason:
 I will consider adding subtle visual details and smoother transitions to improve the browsing experience while keeping the website clean and simple.
 
 Commit: To be added after implementing the changes.
+
+Decision: Adapt
+
+Reason:
+I added a section about my creative background and future
+goal to make my About page more personal and meaningful.
+
+Commit: To be added after committing the changes.
